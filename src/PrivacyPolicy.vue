@@ -1,5 +1,20 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
 import Layout from './layout/Layout.vue';
+
+useHead({
+    title: 'Privacy Policy | TweakIt',
+    meta: [
+        { name: 'description', content: 'How TweakIt collects, uses and protects your information.' },
+        { property: 'og:title', content: 'Privacy Policy | TweakIt' },
+        { property: 'og:description', content: 'How TweakIt collects, uses and protects your information.' },
+        { property: 'og:url', content: 'https://tweakit.today/privacy-policy' },
+        { name: 'twitter:title', content: 'Privacy Policy | TweakIt' },
+        { name: 'twitter:description', content: 'How TweakIt collects, uses and protects your information.' },
+    ],
+    link: [{ rel: 'canonical', href: 'https://tweakit.today/privacy-policy' }],
+});
+
 </script>
 
 <template>

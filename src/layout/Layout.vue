@@ -11,10 +11,10 @@ const data = reactive({
     showNav: false,
 })
 
-data.width = window.innerWidth;
-data.height = window.innerHeight;
-
+// window is not available while pre-rendering, so measure after mount.
 onMounted(() => {
+    data.width = window.innerWidth;
+    data.height = window.innerHeight;
     window.addEventListener('resize', () => {
         data.width = window.innerWidth;
         data.height = window.innerHeight;
@@ -26,7 +26,7 @@ onMounted(() => {
 <template>
     <div id="container"
         class="bg-radial-green scroll-smooth font-inter text-slate-200 tracking-wider flex flex-col items-center overflow-y-auto overflow-x-hidden"
-        :style="{ width: data.width + 'px', height: data.height + 'px' }">
+        :style="data.width ? { width: data.width + 'px', height: data.height + 'px' } : { width: '100vw', height: '100vh' }">
         <!-- <div class="w-full p-3 gap-x-2 bg-primary text-dark flex items-center justify-center"> <svg
                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -45,8 +45,9 @@ onMounted(() => {
                             <img src="../assets/logo.svg" />
                         </div>
                     </router-link>
-                    <nav v-show="data.width > 640 || data.showNav"
-                        :style="{ width: data.width > 640 ? 'auto' : data.width + 'px', height: data.width > 640 ? 'auto' : data.height + 'px' }"
+                    <nav v-show="data.width === 0 || data.width > 640 || data.showNav"
+                        :class="{ 'hidden sm:flex': data.width === 0 }"
+                        :style="data.width === 0 || data.width > 640 ? {} : { width: data.width + 'px', height: data.height + 'px' }"
                         class="flex sm:flex-row flex-col z-10 justify-center sm:bg-none bg-nav-gradient sm:justify-start fixed  top-0 left-0 sm:relative gap-y-8 items-center sm:gap-x-12">
                         <svg @click="data.showNav = false" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"

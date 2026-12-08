@@ -10,6 +10,15 @@ import ChangeLetterSpacing from '../../assets/features/change-letter-spacing.web
 import ChangeWordSpacing from '../../assets/features/change-word-spacing.webm?url'
 import ChangeLineHeight from '../../assets/features/change-line-height.webm?url'
 
+import ChangeBackgroundPoster from '../../assets/posters/change-background.webp?url'
+import ChangeWidthPoster from '../../assets/posters/change-width.webp?url'
+import ChangeFontColorPoster from '../../assets/posters/change-font-color.webp?url'
+import ChangeFontSizePoster from '../../assets/posters/change-font-size.webp?url'
+import ChangeFontFamilyPoster from '../../assets/posters/change-font-family.webp?url'
+import ChangeLetterSpacingPoster from '../../assets/posters/change-letter-spacing.webp?url'
+import ChangeWordSpacingPoster from '../../assets/posters/change-word-spacing.webp?url'
+import ChangeLineHeightPoster from '../../assets/posters/change-line-height.webp?url'
+
 const styles: {
     [key: string]: any
 } = {
@@ -24,6 +33,17 @@ const styles: {
     'Letter Spacing': ChangeLetterSpacing,
     'Word Spacing': ChangeWordSpacing,
     'Line Height': ChangeLineHeight,
+}
+
+const posters: { [key: string]: string } = {
+    [ChangeBackground]: ChangeBackgroundPoster,
+    [ChangeWidth]: ChangeWidthPoster,
+    [ChangeFontColor]: ChangeFontColorPoster,
+    [ChangeFontSize]: ChangeFontSizePoster,
+    [ChangeFontFamily]: ChangeFontFamilyPoster,
+    [ChangeLetterSpacing]: ChangeLetterSpacingPoster,
+    [ChangeWordSpacing]: ChangeWordSpacingPoster,
+    [ChangeLineHeight]: ChangeLineHeightPoster,
 }
 
 const selectedStyle: Ref<string> = ref('Background Color');
@@ -46,7 +66,8 @@ const selectedStyle: Ref<string> = ref('Background Color');
                 {{ style }}
             </div>
         </div>
-        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline :src="styles[selectedStyle]">
+        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline preload="none"
+            :poster="posters[styles[selectedStyle]]" :src="styles[selectedStyle]">
 
         </video>
     </section>

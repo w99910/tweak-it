@@ -17,6 +17,7 @@
                         <a href="/#pricing" class="no-underline">Pricing</a>
                         <a href="https://doc.tweakit.today" target="_blank" class="no-underline">Documentation</a>
                         <a href="/#why-us" class="no-underline">Why Us?</a>
+                        <a href="/transparent-youtube" class="no-underline">Transparent YouTube</a>
                         <a href="https://www.linkedin.com/in/thomas-brillion/" class="no-underline">Creator</a>
                     </div>
                 </div>
@@ -75,7 +76,7 @@
                         </svg></a>
 
                 </div>
-                <p>© 2025 Tweak It. All right reserved.</p>
+                <p>© {{ new Date().getFullYear() }} TweakIt. All rights reserved.</p>
             </div>
         </div>
     </footer>
