@@ -123,6 +123,8 @@ useHead({
                     <span class="w-6 h-6 flex" v-html="arrowRight"></span>
                 </button>
                 <router-link to="/" class="underline text-primary">See everything TweakIt can do</router-link>
+                <router-link to="/blog/change-youtube-background" class="underline text-primary">More ways to change
+                    the YouTube background</router-link>
             </footer>
         </article>
     </layout>
