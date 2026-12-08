@@ -18,6 +18,7 @@
                         <a href="https://doc.tweakit.today" target="_blank" class="no-underline">Documentation</a>
                         <a href="/#why-us" class="no-underline">Why Us?</a>
                         <a href="/transparent-youtube" class="no-underline">Transparent YouTube</a>
+                        <a href="/blog" class="no-underline">Blog</a>
                         <a href="https://www.linkedin.com/in/thomas-brillion/" class="no-underline">Creator</a>
                     </div>
                 </div>
