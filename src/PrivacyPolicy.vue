@@ -41,6 +41,10 @@ useHead({
                         your account
                         for
                         subscription purposes.</li>
+                    <li class="py-1">Uninstall Survey Answers: If you choose to answer the short survey shown after
+                        removing the extension, we store your answers together with the extension version, your
+                        browser type, and how many days the extension was installed and used. These answers are not
+                        linked to your account or email address.</li>
                 </ul>
             </div>
             <div class="flex flex-col gap-y-2">
@@ -52,6 +56,7 @@ useHead({
                     </li>
                     <li class="py-1">You configure custom settings in the extension.</li>
                     <li class="py-1">You subscribe or make payments using Stripe.</li>
+                    <li class="py-1">You answer the optional survey after removing the extension.</li>
                 </ul>
             </div>
             <div class="flex flex-col gap-y-2">
