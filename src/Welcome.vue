@@ -1,4 +1,11 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
+
+useHead({
+    title: 'Welcome to TweakIt',
+    meta: [{ name: 'description', content: 'Thanks for installing TweakIt.' }, { name: 'robots', content: 'noindex' }],
+    link: [{ rel: 'canonical', href: 'https://tweakit.today/welcome' }],
+});
 import { onMounted } from 'vue';
 import Layout from './layout/Layout.vue';
 

@@ -1,4 +1,11 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
+
+useHead({
+    title: 'Privacy Policy | TweakIt',
+    meta: [{ name: 'description', content: 'How TweakIt collects, uses and protects your information.' }],
+    link: [{ rel: 'canonical', href: 'https://tweakit.today/privacy-policy' }],
+});
 import Layout from './layout/Layout.vue';
 </script>
 

@@ -1,4 +1,9 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
+
+useHead({
+    link: [{ rel: 'canonical', href: 'https://tweakit.today/' }],
+});
 import Layout from './layout/Layout.vue';
 
 import Welcome from './components/Welcome.vue';

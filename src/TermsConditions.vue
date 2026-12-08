@@ -1,4 +1,11 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
+
+useHead({
+    title: 'Terms and Conditions | TweakIt',
+    meta: [{ name: 'description', content: 'Terms and conditions for using the TweakIt browser extension.' }],
+    link: [{ rel: 'canonical', href: 'https://tweakit.today/terms-and-conditions' }],
+});
 import Layout from './layout/Layout.vue';
 </script>
 
