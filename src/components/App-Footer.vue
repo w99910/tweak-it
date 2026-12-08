@@ -16,7 +16,7 @@
                         <a href="/#features" class="no-underline">Features</a>
                         <a href="/#pricing" class="no-underline">Pricing</a>
                         <a href="https://doc.tweakit.today" target="_blank" class="no-underline">Documentation</a>
-                        <a href="/#why-us" class="no-underline">Why Us?</a>
+                        <a href="/#what-tweakit" class="no-underline">Why Us?</a>
                         <a href="/transparent-youtube" class="no-underline">Transparent YouTube</a>
                         <a href="/blog" class="no-underline">Blog</a>
                         <a href="https://www.linkedin.com/in/thomas-brillion/" class="no-underline">Creator</a>
@@ -26,7 +26,7 @@
                     <h2 class="text-primary text-lg font-bold">Support</h2>
                     <div class="flex flex-col gap-y-3 sm:gap-y-5">
                         <a href="/#frequently-asked-questions" class="no-underline">FAQs</a>
-                        <a href="mailto:support@tweakit.today" target="_blank" class="no-underline">Contact Us</a>
+                        <a href="mailto:support@tweakit.today" class="no-underline">Contact Us</a>
                     </div>
                 </div>
                 <div class="flex flex-col gap-y-4 sm:gap-y-8 px-6 sm:px-8">
