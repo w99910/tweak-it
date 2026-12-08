@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import { useHead } from '@unhead/vue';
+import { onMounted } from 'vue';
+import Layout from './layout/Layout.vue';
+import confetti from 'canvas-confetti';
 
 useHead({
     title: 'Welcome to TweakIt',
     meta: [{ name: 'description', content: 'Thanks for installing TweakIt.' }, { name: 'robots', content: 'noindex' }],
     link: [{ rel: 'canonical', href: 'https://tweakit.today/welcome' }],
 });
-import { onMounted } from 'vue';
-import Layout from './layout/Layout.vue';
 
-import confetti from 'canvas-confetti';
 
 onMounted(async () => {
     const colors = ["#ef476f", "#ffd166", "#06d6a0", "#118ab2", "#073b4c"];
