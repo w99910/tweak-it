@@ -91,8 +91,8 @@ useHead({
                     <li>Open <strong>youtube.com</strong> and click the TweakIt icon in your toolbar.</li>
                     <li>In <strong>Preset Styles</strong>, choose <strong>Transparent</strong> (or a gradient preset
                         such as Gradient or Grainy Blue).</li>
-                    <li>Press <strong>Apply Style</strong>. Tick “Apply this style only to this website” to keep other
-                        sites unchanged.</li>
+                    <li>Press <strong>Apply Style</strong>. On the paid plan you can tick “Apply this style only to
+                        this website” to keep other sites unchanged.</li>
                 </ol>
             </section>
 

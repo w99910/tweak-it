@@ -6,7 +6,15 @@ import confetti from 'canvas-confetti';
 
 useHead({
     title: 'Welcome to TweakIt',
-    meta: [{ name: 'description', content: 'Thanks for installing TweakIt.' }, { name: 'robots', content: 'noindex' }],
+    meta: [
+        { name: 'description', content: 'Thanks for installing TweakIt.' },
+        { property: 'og:title', content: 'Welcome to TweakIt' },
+        { property: 'og:description', content: 'Thanks for installing TweakIt.' },
+        { property: 'og:url', content: 'https://tweakit.today/welcome' },
+        { name: 'twitter:title', content: 'Welcome to TweakIt' },
+        { name: 'twitter:description', content: 'Thanks for installing TweakIt.' },
+        { name: 'robots', content: 'noindex' },
+    ],
     link: [{ rel: 'canonical', href: 'https://tweakit.today/welcome' }],
 });
 

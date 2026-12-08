@@ -4,7 +4,14 @@ import Layout from './layout/Layout.vue';
 
 useHead({
     title: 'Terms and Conditions | TweakIt',
-    meta: [{ name: 'description', content: 'Terms and conditions for using the TweakIt browser extension.' }],
+    meta: [
+        { name: 'description', content: 'Terms and conditions for using the TweakIt browser extension.' },
+        { property: 'og:title', content: 'Terms and Conditions | TweakIt' },
+        { property: 'og:description', content: 'Terms and conditions for using the TweakIt browser extension.' },
+        { property: 'og:url', content: 'https://tweakit.today/terms-and-conditions' },
+        { name: 'twitter:title', content: 'Terms and Conditions | TweakIt' },
+        { name: 'twitter:description', content: 'Terms and conditions for using the TweakIt browser extension.' },
+    ],
     link: [{ rel: 'canonical', href: 'https://tweakit.today/terms-and-conditions' }],
 });
 
