@@ -13,7 +13,8 @@ import { lightning } from '../../icons';
             "Exclude Element" feature by
             inputting specific classname or selecting the element manually.
         </p>
-        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline
+        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline preload="none"
+            poster="../../assets/posters/exclude-elements.webp"
             src="../../assets/features/exclude-elements.webm">
 
         </video>

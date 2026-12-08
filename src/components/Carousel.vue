@@ -1,16 +1,14 @@
 <script setup lang="ts">
-// import * as dat from "dat.gui";
-// import { OrbitControls } from "three/examples/jsm/controls/OrbitControls";
 import { onMounted, ref } from "vue";
-import page0 from '../assets/show-cases/show-case-0.png?url';
-import page1 from '../assets/show-cases/show-case-1.png?url';
-import page2 from '../assets/show-cases/show-case-2.png?url';
-import page3 from '../assets/show-cases/show-case-3.png?url';
-import page4 from '../assets/show-cases/show-case-4.png?url';
-import page5 from '../assets/show-cases/show-case-5.png?url';
-import page6 from '../assets/show-cases/show-case-6.png?url';
-import page7 from '../assets/show-cases/show-case-7.png?url';
-import page8 from '../assets/show-cases/show-case-8.png?url';
+import page0 from '../assets/show-cases/show-case-0.webp?url';
+import page1 from '../assets/show-cases/show-case-1.webp?url';
+import page2 from '../assets/show-cases/show-case-2.webp?url';
+import page3 from '../assets/show-cases/show-case-3.webp?url';
+import page4 from '../assets/show-cases/show-case-4.webp?url';
+import page5 from '../assets/show-cases/show-case-5.webp?url';
+import page6 from '../assets/show-cases/show-case-6.webp?url';
+import page7 from '../assets/show-cases/show-case-7.webp?url';
+import page8 from '../assets/show-cases/show-case-8.webp?url';
 import Splide from '@splidejs/splide';
 import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
 
@@ -87,8 +85,8 @@ onMounted(() => {
         <section class="splide" aria-labelledby="carousel-heading">
             <div class="splide__track">
                 <ul class="splide__list">
-                    <li class="splide__slide" v-for="showCase in showCases" :key="showCase"><img class="rounded-lg"
-                            :src="showCase" /></li>
+                    <li class="splide__slide" v-for="showCase in showCases" :key="showCase"><img class="rounded-lg" loading="lazy" decoding="async" width="960" height="539"
+                            alt="A website restyled with TweakIt" :src="showCase" /></li>
                 </ul>
             </div>
         </section>

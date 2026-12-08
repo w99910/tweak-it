@@ -75,7 +75,7 @@
                         </svg></a>
 
                 </div>
-                <p>© 2025 Tweak It. All right reserved.</p>
+                <p>© {{ new Date().getFullYear() }} TweakIt. All rights reserved.</p>
             </div>
         </div>
     </footer>

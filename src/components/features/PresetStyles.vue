@@ -11,7 +11,8 @@ import { lightning } from '../../icons';
         <p>Explore several preset styles available in TweakIt. We will also add more preset styles frequently. Stay
             tuned!!
         </p>
-        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline src="../../assets/preset-styles.mp4">
+        <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline preload="none"
+            poster="../../assets/posters/preset-styles.webp" src="../../assets/preset-styles.mp4">
 
         </video>
     </section>
