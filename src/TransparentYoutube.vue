@@ -125,6 +125,8 @@ useHead({
                 <router-link to="/" class="underline text-primary">See everything TweakIt can do</router-link>
                 <router-link to="/blog/change-youtube-background" class="underline text-primary">More ways to change
                     the YouTube background</router-link>
+                <router-link to="/blog/transparent-browser-glass-ui" class="underline text-primary">Make your whole
+                    browser transparent</router-link>
             </footer>
         </article>
     </layout>
