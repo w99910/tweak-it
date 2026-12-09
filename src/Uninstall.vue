@@ -109,7 +109,7 @@ const submit = async () => {
 
                 <p class="text-sm text-slate-400">
                     Removed it by mistake?
-                    <a href="https://chromewebstore.google.com/detail/tweak-it/gkeoohnfijokalcjimhnodjlbdgfbibb"
+                    <a href="https://chromewebstore.google.com/detail/tweakit-custom-themes-for/gkeoohnfijokalcjimhnodjlbdgfbibb"
                         target="_blank">Reinstall from the Chrome Web Store</a>
                     or <a href="https://addons.mozilla.org/firefox/addon/tweak-it/" target="_blank">Firefox Add-ons</a>.
                 </p>
