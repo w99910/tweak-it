@@ -27,12 +27,96 @@ const cta = `<p>TweakIt is free to install on Chrome, Firefox, Edge, Brave, Arc 
 
 export const posts: BlogPost[] = [
     {
+        slug: 'transparent-browser-glass-ui',
+        title: 'Transparent Browser Guide: Glass UI in Zen, Firefox and Chrome',
+        heading: 'How to make your browser transparent (glass UI)',
+        description:
+            'Want a see-through, glass-style browser? Here is what really works in Zen, Firefox and Chrome, and how TweakIt makes the websites themselves transparent.',
+        published: '2026-12-09',
+        image: 'show-case-7.webp',
+        imageAlt: 'Twitch in Chrome with a transparent page and a blue and pink gradient showing through behind the streams',
+        body: `
+<p>Transparent, frosted "glass" browsers are everywhere on setup screenshots: the desktop wallpaper glows through the tabs, the sidebar and even the web page. Getting that look yourself is confusing, because it is really two separate effects, and every browser handles them differently.</p>
+<ul>
+  <li><strong>A transparent browser window.</strong> The browser's own frame, toolbar and tab area let your desktop show through. Only the browser itself can do this.</li>
+  <li><strong>Transparent websites.</strong> The page you are reading drops its solid white or black background, so whatever is behind it shows through. This is what <strong>TweakIt</strong> does, on any site, in any browser.</li>
+</ul>
+<p>You need the second part in every browser. Even in a browser with a see-through window, almost every website paints its own solid background on top, so the page stays a flat white or black rectangle. This guide covers both parts, browser by browser, and is honest about where each one works.</p>
+
+<h2>The quick answer</h2>
+<ul>
+  <li><strong>Zen:</strong> yes, the full effect. Zen can make its window translucent, and with TweakIt the websites become see-through too, so your wallpaper shows behind the page.</li>
+  <li><strong>Firefox:</strong> possible with some setup. Firefox has no switch for it, but a <code>userChrome.css</code> tweak plus TweakIt gets you there.</li>
+  <li><strong>Chrome, Edge, Brave, Opera and other Chromium browsers:</strong> no real window transparency. You can still get a convincing glass look on websites with TweakIt, by putting a gradient or your own wallpaper behind a see-through page.</li>
+</ul>
+
+<h2>What TweakIt adds: see-through websites with frosted menus</h2>
+<p>TweakIt is a browser extension that restyles websites. Its glass features work the same way in every browser:</p>
+<ul>
+  <li><strong>The Transparent preset</strong> removes the solid backgrounds from the page and its panels and switches the text to white, so whatever sits behind the page shows through.</li>
+  <li><strong>Picture and gradient presets</strong> such as <strong>Gradient</strong>, <strong>Even Night</strong>, <strong>Dark Blue</strong>, <strong>Grainy Blue</strong>, <strong>Sky Background</strong> and <strong>Forest Background</strong> make the page see-through and put a background behind it in one step.</li>
+  <li><strong>Frosted-glass menus.</strong> On a see-through style, menus, dropdowns, dialogs and tooltips get a tinted, blurred surface of their own, so they look like frosted glass instead of printing their text over the page behind them.</li>
+  <li><strong>Readable text.</strong> TweakIt checks text against what is behind it and fixes text that would be hard to read, and keeps colourful buttons and badges in their own colour.</li>
+  <li><strong>Your own wallpaper</strong> (paid plan). Set any image or CSS gradient as the background in a custom style.</li>
+</ul>
+<p>All presets, including Transparent and the gradient themes, are free.</p>
+
+<h2>Zen: a fully transparent browser</h2>
+<p><a href="https://zen-browser.app/" target="_blank" rel="noopener">Zen</a> is a Firefox-based browser with transparency built in. Setting names can change between releases, so check them against <a href="https://docs.zen-browser.app/guides/about-config-flags" target="_blank" rel="noopener">Zen's about:config guide</a> if something doesn't match.</p>
+<ol>
+  <li>Type <code>about:config</code> in the address bar and accept the warning.</li>
+  <li>Set <code>browser.tabs.allow_transparent_browser</code> to <strong>true</strong>. Zen's guide describes it as changing the default website background to your theme colour, so a page without its own background shows the browser behind it.</li>
+  <li>Turn on the window effect for your system:
+    <ul>
+      <li><strong>Windows 11:</strong> Zen uses Windows' acrylic blur by default (<code>zen.theme.acrylic-elements</code>). Community guides also set <code>widget.transparent-windows</code> and <code>widget.windows.mica</code> to true.</li>
+      <li><strong>Linux:</strong> set <code>zen.widget.linux.transparency</code> to true. On KDE Plasma, blur needs a compositor effect such as kwin-effects-forceblur.</li>
+      <li><strong>macOS:</strong> Zen's macOS window settings have changed between releases; search <code>about:config</code> for <code>macos</code> to see the translucency options in your version.</li>
+    </ul>
+  </li>
+  <li>Restart Zen. Then right-click the toolbar, choose <strong>Change Theme Colors</strong> and pick a colour with some transparency, so the window tint is light enough to see through.</li>
+  <li>Install TweakIt from Firefox Add-ons (Zen installs Firefox extensions).</li>
+  <li>Open any website, click the TweakIt icon, choose <strong>Transparent</strong> in <strong>Preset Styles</strong> and press <strong>Apply Style</strong>.</li>
+</ol>
+<p>Now the website itself is clear, so the translucent Zen window, and the wallpaper behind it, shows through the page. Because Transparent uses white text, it reads best over a dark or mid-tone wallpaper or theme colour.</p>
+<p>Zen's guide warns that the transparency setting can make some websites look wrong on their own. That is the part TweakIt takes care of: it clears backgrounds in a consistent way and gives menus and popups a frosted surface. If you use another tool that recolours sites, such as Dark Reader, turn it off on the sites you make transparent so the two don't fight.</p>
+
+<h2>Firefox: transparent with a userChrome.css tweak</h2>
+<p>Regular Firefox has no menu option for a transparent window, but its window can be made see-through with a custom stylesheet:</p>
+<ol>
+  <li>In <code>about:config</code>, set <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> and <code>browser.tabs.allow_transparent_browser</code> to <strong>true</strong>.</li>
+  <li>Add a <code>userChrome.css</code> file to your profile's <code>chrome</code> folder that removes the window and toolbar backgrounds. Several community projects on GitHub share ready-made ones; pick one tested on your operating system and Firefox version, because the results vary between Windows, macOS and Linux.</li>
+  <li>Install TweakIt from Firefox Add-ons and apply the <strong>Transparent</strong> preset on the sites you want see-through.</li>
+</ol>
+<p>If you don't want to edit Firefox's files, skip the window part and use a TweakIt gradient or picture preset instead, as in the Chrome section below. It looks almost the same in a normal-sized window.</p>
+
+<h2>Chrome, Edge and Brave: the glass look without a transparent window</h2>
+<p>Chrome does not let the browser window become see-through. Chrome themes can change the colours and images of the frame and new tab page, but they can't make it transparent, and no extension can either. Chrome's experimental Windows 11 Mica title bar only ever lived behind a flag, and recent reports say Google is <a href="https://piunikaweb.com/2026/08/07/chrome-removing-windows-11-mica-titlebar" target="_blank" rel="noopener">removing that experiment</a>. Edge, Brave and Opera are built on the same engine, and none of them lets a web page show the desktop behind it.</p>
+<p>What you can do in Chrome is make the websites transparent and choose what shows through. With TweakIt:</p>
+<ol>
+  <li>Install TweakIt from the Chrome Web Store.</li>
+  <li>Open a site and click the TweakIt icon.</li>
+  <li>Pick a see-through preset with a background: <strong>Gradient</strong>, <strong>Even Night</strong> or <strong>Dark Blue</strong> for a glowing colour wash, <strong>Grainy Blue</strong> or <strong>Grainy Dark</strong> for a textured look, or <strong>Sky Background</strong> and <strong>Forest Background</strong> for a photo.</li>
+  <li>Press <strong>Apply Style</strong>. Menus and dialogs on the page now open as frosted glass panels over that background.</li>
+</ol>
+<p><strong>Match your desktop.</strong> For the closest thing to a transparent browser in Chrome, subscribers can use their own desktop wallpaper as the background: open <strong>Custom Style</strong>, set <strong>Background Image</strong> under <strong>General</strong> to the wallpaper's image address, and save it with <strong>Create Style</strong>. With a maximised window, the page looks like it sits on your desktop. The <a href="https://doc.tweakit.today/CustomStyle/Background_Image" target="_blank" rel="noopener">background image guide</a> has the details.</p>
+<p>The Transparent preset on its own is less useful in Chrome, because there is nothing see-through behind the page: you get a plain dark page. Pair it with a background as above.</p>
+
+<h2>Keep the glass look on the sites you choose</h2>
+<p>A transparent style suits YouTube, Twitch, Reddit and other media-heavy sites, while you may want spreadsheets or work tools left alone. Subscribers can tick <strong>Apply this style only to this website</strong>, turn on <strong>auto-apply</strong> so the style is back each time a page loads, and <strong>sync</strong> styles between browsers, so the same glass theme follows you from Zen at home to Chrome at work.</p>
+<p>If a single panel on a site ends up see-through when you'd rather it stayed solid, <a href="https://doc.tweakit.today/CustomStyle/exclude_elements" target="_blank" rel="noopener">Exclude Elements</a> keeps that part of the page as it was. For YouTube specifically, see <a href="/transparent-youtube">how to make YouTube transparent</a>.</p>
+
+<h2>Get started</h2>
+${cta}
+`,
+    },
+    {
         slug: 'change-youtube-background',
         title: 'How to Change the YouTube Background: Transparent, Gradient or Your Own Image',
         heading: 'How to change the YouTube background',
         description:
             'YouTube only offers light and dark themes. Here is how to give YouTube a transparent, gradient or custom image background with a free browser extension.',
         published: '2026-12-08',
+        updated: '2026-12-09',
         image: 'show-case-1.webp',
         imageAlt: 'YouTube music page with a pink and blue gradient background showing through a transparent page',
         body: `
@@ -40,7 +124,7 @@ export const posts: BlogPost[] = [
 <p>This guide shows how to change the YouTube background with <strong>TweakIt</strong>, a browser extension that restyles websites. It takes about a minute and the basic themes are free.</p>
 
 <h2>Option 1: make YouTube transparent</h2>
-<p>The most popular look is a transparent YouTube, where the solid white or black background disappears and the page sits on top of a softer background. We have a full guide for this on the <a href="/transparent-youtube">transparent YouTube page</a>, but the short version is:</p>
+<p>The most popular look is a transparent YouTube, where the solid white or black background disappears and the page sits on top of a softer background. We have a full guide for this on the <a href="/transparent-youtube">transparent YouTube page</a>, and a guide to <a href="/blog/transparent-browser-glass-ui">making your whole browser transparent</a> in Zen, Firefox and Chrome. The short version is:</p>
 <ol>
   <li>Install TweakIt from the Chrome Web Store or Firefox Add-ons.</li>
   <li>Open <strong>youtube.com</strong> and click the TweakIt icon in your browser toolbar.</li>
