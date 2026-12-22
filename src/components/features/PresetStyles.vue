@@ -8,8 +8,8 @@ import { lightning } from '../../icons';
             <div v-html="lightning" class="w-6 h-6 text-primary"></div>
             <h3 class="text-xl gradient-text font-semibold"> Preset Styles</h3>
         </header>
-        <p>Explore several preset styles available in TweakIt. We will also add more preset styles frequently. Stay
-            tuned!!
+        <p>Pick from 18 free preset styles, from dark mode to gradients, photo backgrounds and reading themes.
+            <router-link to="/themes" class="text-primary underline">See all 18 themes</router-link>.
         </p>
         <video class="mt-8 rounded-lg opacity-80" muted controls loop playsinline preload="none"
             poster="../../assets/posters/preset-styles.webp" src="../../assets/preset-styles.mp4">

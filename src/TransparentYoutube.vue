@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useHead } from '@unhead/vue';
 import Layout from './layout/Layout.vue';
-import { open } from './api';
+import InstallButton from './components/InstallButton.vue';
 import { arrowRight } from './icons';
 import youtubeShowcase from './assets/show-cases/show-case-1.webp?url';
 
@@ -69,11 +69,10 @@ useHead({
                     TweakIt is a browser extension that replaces YouTube’s flat background with a transparent,
                     gradient or custom-image theme. Pick a preset, press apply, and YouTube looks the way you want.
                 </p>
-                <button @click="open"
-                    class="flex items-center gap-x-2 px-6 py-3 rounded-lg bg-primary text-text-primary font-medium">
-                    Add TweakIt for free
+                <InstallButton class="px-6 py-3" v-slot="{ browser }">
+                    Add TweakIt to {{ browser }}, free
                     <span class="w-6 h-6 flex" v-html="arrowRight"></span>
-                </button>
+                </InstallButton>
             </header>
 
             <figure class="flex flex-col items-center gap-y-3">
@@ -91,8 +90,8 @@ useHead({
                     <li>Open <strong>youtube.com</strong> and click the TweakIt icon in your toolbar.</li>
                     <li>In <strong>Preset Styles</strong>, choose <strong>Transparent</strong> (or a gradient preset
                         such as Gradient or Grainy Blue).</li>
-                    <li>Press <strong>Apply Style</strong>. On the paid plan you can tick “Apply this style only to
-                        this website” to keep other sites unchanged.</li>
+                    <li>Press <strong>Apply Style</strong>. On the paid plan, <strong>Apply to</strong> can keep the theme
+                        on youtube.com alone, so other sites stay unchanged.</li>
                 </ol>
             </section>
 
@@ -117,11 +116,10 @@ useHead({
 
             <footer class="flex flex-col items-center gap-y-4 pb-8">
                 <p class="text-lg">Ready to restyle YouTube?</p>
-                <button @click="open"
-                    class="flex items-center gap-x-2 px-6 py-3 rounded-lg bg-primary text-text-primary font-medium">
+                <InstallButton class="px-6 py-3">
                     Get TweakIt
                     <span class="w-6 h-6 flex" v-html="arrowRight"></span>
-                </button>
+                </InstallButton>
                 <router-link to="/" class="underline text-primary">See everything TweakIt can do</router-link>
                 <router-link to="/blog/change-youtube-background" class="underline text-primary">More ways to change
                     the YouTube background</router-link>

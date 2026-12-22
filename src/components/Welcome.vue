@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
-import { open } from '../api';
-import { arrowRight, star } from '../icons';
+import InstallButton from './InstallButton.vue';
+import { arrowRight } from '../icons';
 // import Laptop from './Laptop.vue';
 // @ts-ignore
 import Carousel from './Carousel.vue';
@@ -34,30 +34,17 @@ onMounted(() => {
 
 <template>
     <section ref="r" class="flex z-10 flex-col w-full items-center justify-center px-4 sm:px-0 pt-[5vh] sm:pt-[10vh]">
-        <h1 class="font-bold text-5xl relative">Your Web, Your Style!
-        </h1>
-        <div class="font-medium flex-wrap mt-5 text-text-gray flex items-center gap-2">
-            <span class="px-2 py-1 rounded border-primary border text-primary">Easy-To-Use</span> <span
-                class="px-2 py-1 rounded border-primary border text-primary">
-                Feature-Rich</span> <span class="px-2 py-1 rounded border-primary border text-primary"> Efficient</span>
-        </div>
-        <!-- <div class="flex items-center gap-x-4 md:gap-x-8 mt-8 justify-center">
-            <span class="flex w-6 h-6 text-primary" v-html="star"></span>
-            <p>
-                Limited-Time Offer:
-                <span class="text-primary"> Join the first 100 users </span> and
-                <span class="text-primary">get 50% discount - $0.99 for your first 12 months!</span>
-                <br>
-                Don't miss out, the price increases to $1.99 per month after.
-            </p>
-        </div> -->
-        <div class="flex font-semibold text-xl  items-center capitalize gap-x-2 md:gap-x-4 mt-8 justify-center">
-            <span class="flex w-6  h-6 text-primary" v-html="star"></span>
-            <p>Tweak a look of any website to your taste</p>
-        </div>
+        <p class="text-primary font-semibold tracking-wide">Your Web, Your Style!</p>
+        <h1 class="font-bold text-4xl sm:text-5xl text-center mt-3">Custom themes for any website</h1>
+        <p class="mt-5 text-center max-w-2xl text-lg text-text-gray leading-relaxed">
+            TweakIt is a free browser extension that changes how websites look. Make pages transparent, put a
+            picture or gradient behind them, switch fonts and colours, or pick one of 18 ready-made themes,
+            dark mode included.
+        </p>
         <div class="flex sm:flex-row flex-col items-center w-full justify-center gap-x-4 mt-8">
-            <p>Available On: </p>
-            <div class="flex gap-x-4 items-center sm:mt-0 mt-2">
+            <p>Works in</p>
+            <div class="flex gap-x-4 items-center sm:mt-0 mt-2" role="img"
+                aria-label="Chrome, Chromium, Brave, Arc, Firefox and Zen">
                 <svg id="chrome-icon" class="w-8 h-10" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100"
                     height="100" viewBox="0 0 48 48">
                     <path fill="#4caf50"
@@ -248,13 +235,11 @@ onMounted(() => {
             </div>
         </div>
         <div class="flex items-center gap-4 flex-col sm:flex-row mt-8">
-            <button @click="open"
-                class="focus:outline-none px-8 flex items-center gap-x-2 py-4 rounded-lg bg-primary text-text-primary ">
-                Get started For Free
-                <p class="w-6 h-6" v-html="arrowRight">
-
-                </p>
-            </button>
+            <InstallButton class="px-8 py-4" v-slot="{ browser }">
+                Add to {{ browser }}, it's free
+                <span class="w-6 h-6 flex" v-html="arrowRight"></span>
+            </InstallButton>
+            <router-link to="/themes" class="underline text-primary px-4 py-2">See all 18 free themes</router-link>
             <!-- <a href="https://www.producthunt.com/posts/tweakit?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-tweakit"
                 target="_blank"><img
                     src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=692325&theme=light"

@@ -4,6 +4,11 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+    scroll-behavior: smooth;
+    background-color: #05130f;
+}
+
 @layer components {
     .gradient-text {
         @apply bg-clip-text text-transparent bg-text-gradient;
@@ -31,6 +36,28 @@
 
     a {
         @apply text-primary underline;
+    }
+
+    /* A link that looks like the main button. */
+    .cta {
+        @apply inline-flex items-center justify-center gap-x-2 rounded-lg bg-primary text-text-primary font-medium no-underline;
+        transition: all 0.3s ease-out;
+        box-shadow: 0px 0px 70px 20px rgba(63, 227, 194, 0.15);
+    }
+    .cta:hover {
+        background-color: #0ffccc;
+        box-shadow: 0px 0px 70px 20px rgba(63, 227, 194, 0.226);
+    }
+    .cta svg.arrow, .cta:hover svg.arrow {
+        transition: transform 0.3s ease-in-out;
+    }
+    .cta:hover svg.arrow {
+        transform: translateX(5px);
+    }
+
+    /* Anchors land below the sticky header. */
+    #features, #pricing, #frequently-asked-questions, #what-tweakit {
+        scroll-margin-top: 5rem;
     }
 
 }

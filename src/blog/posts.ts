@@ -27,12 +27,62 @@ const cta = `<p>TweakIt is free to install on Chrome, Firefox, Edge, Brave, Arc 
 
 export const posts: BlogPost[] = [
     {
+        slug: 'change-website-background',
+        title: 'How to Change the Background of Any Website (Colour, Picture or Gradient)',
+        heading: 'How to change the background of any website',
+        description:
+            'Swap a website’s white background for a colour, photo or gradient. Three ways to do it in your browser, from a one-click theme to your own CSS.',
+        published: '2026-12-22',
+        image: 'show-case-8.webp',
+        imageAlt: 'A GitHub dashboard with a dark blue background added by TweakIt',
+        body: `
+<p>Most websites give you a white background, a dark one if you are lucky, and nothing else. You can still change it. The change happens only in your browser, so the site itself is untouched and nobody else sees it.</p>
+
+<h2>The quick way: pick a ready-made background</h2>
+<p><strong>TweakIt</strong> is a browser extension that restyles websites. Its free preset themes include several that replace the background:</p>
+<ul>
+  <li><strong>Gradient</strong>, <strong>Dark Blue</strong>, <strong>Even Night</strong> and <strong>Soft Pink</strong> for colour gradients;</li>
+  <li><strong>Sky Background</strong> and <strong>Forest Background</strong> for photos;</li>
+  <li><strong>Grainy Blue</strong>, <strong>Grainy White</strong> and <strong>Grainy Dark</strong> for a soft paper texture;</li>
+  <li><strong>Transparent</strong>, which removes the background for see-through browsers such as Zen.</li>
+</ul>
+<ol>
+  <li>Install TweakIt from the Chrome Web Store or Firefox Add-ons.</li>
+  <li>Open the website and click the TweakIt icon in your toolbar.</li>
+  <li>Pick a theme under <strong>Preset Styles</strong> and press <strong>Apply Style</strong>. <strong>Reset</strong> puts the page back.</li>
+</ol>
+<p>The <a href="/themes">themes page</a> shows what each one looks like.</p>
+
+<h2>Use your own picture, colour or gradient</h2>
+<p>With the lifetime plan you can make a custom style. In the <strong>Custom Style</strong> tab:</p>
+<ul>
+  <li><strong>Background Color</strong> sets a single colour, such as a warm off-white that is easier on the eyes than pure white.</li>
+  <li><strong>Background Image</strong> takes the address of a picture (right-click a picture and choose <em>Copy image address</em>) or any CSS gradient, for example <code>linear-gradient(160deg, #0093e9, #80d0c7)</code>.</li>
+</ul>
+<p>Set <strong>Color</strong>, the text colour, to match, save it with <strong>Create Style</strong>, and use <strong>Apply to</strong> to keep it on one website or use it everywhere. The <a href="https://doc.tweakit.today/CustomStyle/Background_Image" target="_blank" rel="noopener">background image guide</a> has more examples.</p>
+
+<h2>The do-it-yourself way: your own CSS</h2>
+<p>If you know CSS, a userstyle manager such as Stylus can add rules to a site, for example:</p>
+<pre><code>html, body {
+  background: #1b1b2f !important;
+}</code></pre>
+<p>This gives you full control, but most sites also paint their panels, cards and headers in solid colours, so you usually need more rules for each site and have to update them when the site changes. TweakIt does that part for you: it makes the panels follow the new background, adjusts the text so it stays readable and gives menus a frosted surface.</p>
+
+<h2>Where it can't change the background</h2>
+<p>No extension can restyle the browser's own pages, such as settings or a new tab, or the extension stores.</p>
+
+<h2>Get started</h2>
+${cta}
+`,
+    },
+    {
         slug: 'transparent-browser-glass-ui',
         title: 'Transparent Browser Guide: Glass UI in Zen, Firefox and Chrome',
         heading: 'How to make your browser transparent (glass UI)',
         description:
             'Want a see-through, glass-style browser? Here is what really works in Zen, Firefox and Chrome, and how TweakIt makes the websites themselves transparent.',
         published: '2026-12-09',
+        updated: '2026-12-22',
         image: 'show-case-7.webp',
         imageAlt: 'Twitch in Chrome with a transparent page and a blue and pink gradient showing through behind the streams',
         body: `
@@ -102,7 +152,7 @@ export const posts: BlogPost[] = [
 <p>The Transparent preset on its own is less useful in Chrome, because there is nothing see-through behind the page: you get a plain dark page. Pair it with a background as above.</p>
 
 <h2>Keep the glass look on the sites you choose</h2>
-<p>A transparent style suits YouTube, Twitch, Reddit and other media-heavy sites, while you may want spreadsheets or work tools left alone. Subscribers can tick <strong>Apply this style only to this website</strong>, turn on <strong>auto-apply</strong> so the style is back each time a page loads, and <strong>sync</strong> styles between browsers, so the same glass theme follows you from Zen at home to Chrome at work.</p>
+<p>A transparent style suits YouTube, Twitch, Reddit and other media-heavy sites, while you may want spreadsheets or work tools left alone. Subscribers can use <strong>Apply to</strong> to keep a style on one site, turn on <strong>Re-apply my styles when pages load</strong> so it is back each time, and <strong>sync</strong> styles between browsers, so the same glass theme follows you from Zen at home to Chrome at work.</p>
 <p>If a single panel on a site ends up see-through when you'd rather it stayed solid, <a href="https://doc.tweakit.today/CustomStyle/exclude_elements" target="_blank" rel="noopener">Exclude Elements</a> keeps that part of the page as it was. For YouTube specifically, see <a href="/transparent-youtube">how to make YouTube transparent</a>.</p>
 
 <h2>Get started</h2>
@@ -116,7 +166,7 @@ ${cta}
         description:
             'YouTube only offers light and dark themes. Here is how to give YouTube a transparent, gradient or custom image background with a free browser extension.',
         published: '2026-12-08',
-        updated: '2026-12-09',
+        updated: '2026-12-22',
         image: 'show-case-1.webp',
         imageAlt: 'YouTube music page with a pink and blue gradient background showing through a transparent page',
         body: `
@@ -153,7 +203,7 @@ ${cta}
 <p>The <a href="https://doc.tweakit.today/CustomStyle/Background_Image" target="_blank" rel="noopener">background image guide</a> in the documentation covers the details.</p>
 
 <h2>Keep YouTube styled but leave other sites alone</h2>
-<p>By default a style applies to every site. Subscribers can tick <strong>Apply this style only to this website</strong> before applying, so YouTube gets its gradient while Gmail or your work tools stay as they are. Subscribers can also turn on <strong>auto-apply</strong> in Settings so the style is put back every time a page loads, without opening the extension.</p>
+<p>Subscribers choose where a style goes with <strong>Apply to</strong>: only this site, the whole domain or every website. YouTube gets its gradient while Gmail or your work tools stay as they are. They can also turn on <strong>Re-apply my styles when pages load</strong> in Settings, so the style is put back every time a page loads without opening the extension.</p>
 
 <h2>What if a menu looks wrong?</h2>
 <p>YouTube has many pop-up menus, and occasionally one of them ends up see-through when you'd rather it stayed solid. In a custom style you can use <strong>Exclude Elements</strong> to keep a specific part of the page untouched. The documentation's <a href="https://doc.tweakit.today/CustomStyle/exclude_elements" target="_blank" rel="noopener">exclude elements guide</a> walks through doing this for the YouTube profile menu.</p>
@@ -169,6 +219,7 @@ ${cta}
         description:
             'Plenty of websites still have no dark mode. Here is how to switch any site to a dark theme in your browser, with free presets and optional custom colours.',
         published: '2026-12-08',
+        updated: '2026-12-22',
         image: 'show-case-3.webp',
         imageAlt: 'A Discord server channel shown in a dark theme',
         body: `
@@ -196,13 +247,13 @@ ${cta}
 <p>TweakIt adjusts text colours so they stay readable on the new background, which is the part that usually breaks when you darken a page by hand.</p>
 
 <h2>Make your own dark theme</h2>
-<p>If none of the presets is quite right, subscribers can build a custom style. In the <strong>Custom Style</strong> tab you can set your own <strong>Background Color</strong> and <strong>Font Color</strong>, and give headings and paragraphs their own colours. Save it with <strong>Create Style</strong> and it appears next to the presets.</p>
+<p>If none of the presets is quite right, subscribers can build a custom style. In the <strong>Custom Style</strong> tab you can set your own <strong>Background Color</strong> and <strong>Color</strong> for the text, and give headings and paragraphs their own colours. Save it with <strong>Create Style</strong> and it appears next to the presets.</p>
 
 <h2>Keep dark mode on as you browse</h2>
 <p>On the free plan you apply a style when you want it. With the paid plan you can:</p>
 <ul>
-  <li>turn on <strong>auto-apply</strong> in Settings, so your dark theme is applied whenever a page loads;</li>
-  <li>tick <strong>Apply this style only to this website</strong>, so only the sites you choose go dark;</li>
+  <li>turn on <strong>Re-apply my styles when pages load</strong> in Settings, so your dark theme is back whenever a page loads;</li>
+  <li>use <strong>Apply to</strong> to pick this site, the whole domain or every website, so only the sites you choose go dark;</li>
   <li>turn on <strong>sync</strong>, so your styles follow you to your other browsers.</li>
 </ul>
 
@@ -220,6 +271,7 @@ ${cta}
         description:
             'Reddit only lets you choose light or dark mode. Here is how to give Reddit a custom theme with new backgrounds, colours and fonts using a browser extension.',
         published: '2026-12-08',
+        updated: '2026-12-22',
         image: 'show-case-2.webp',
         imageAlt: 'Reddit home feed restyled with a bright blue background',
         body: `
@@ -253,7 +305,7 @@ ${cta}
 <p>When it looks right, click <strong>Create Style</strong>, name it something like "My Reddit", and it joins your presets.</p>
 
 <h2>Use the theme only on Reddit</h2>
-<p>Normally a style applies everywhere. To keep your theme on Reddit alone, subscribers tick <strong>Apply this style only to this website</strong> before pressing Apply. Turn on <strong>auto-apply</strong> in Settings and your Reddit theme is there every time you open the site, and with <strong>sync</strong> it carries over to your other browsers.</p>
+<p>To keep your theme on Reddit alone, subscribers set <strong>Apply to</strong> to Reddit only before pressing <strong>Apply Style</strong>. Turn on <strong>Re-apply my styles when pages load</strong> in Settings and your Reddit theme is there every time you open the site, and with <strong>sync</strong> it carries over to your other browsers.</p>
 
 <h2>Get started</h2>
 ${cta}
@@ -266,6 +318,7 @@ ${cta}
         description:
             'Don’t like the font a website uses? Here is how to change the font, size and spacing of any site in Chrome or Firefox, with free presets or any Google Font.',
         published: '2026-12-08',
+        updated: '2026-12-22',
         body: `
 <p>Some websites use fonts that are too thin, too small or just hard to read. Browsers let you set a default font, but most sites override it with their own. To really change the font on a website, you need an extension that restyles the page.</p>
 <p>Here is how to do it with <strong>TweakIt</strong>.</p>
@@ -297,12 +350,12 @@ ${cta}
   <li><strong>Font Size</strong>, in px or em;</li>
   <li><strong>Line Height</strong>, to give lines more room;</li>
   <li><strong>Letter Spacing</strong> and <strong>Word Spacing</strong>, which many people with dyslexia find helpful;</li>
-  <li><strong>Font Color</strong>, if the site's grey text is too faint.</li>
+  <li><strong>Color</strong> (the text colour), if the site's grey text is too faint.</li>
 </ul>
 <p>Each setting has its own page in the <a href="https://doc.tweakit.today/CustomStyle/Font_Family" target="_blank" rel="noopener">documentation</a>.</p>
 
 <h2>One font everywhere, or just on one site</h2>
-<p>A style applies to every website by default, which is handy if you want the same comfortable font everywhere. Subscribers can instead tick <strong>Apply this style only to this website</strong>, and turn on <strong>auto-apply</strong> so the font is used every time the page loads.</p>
+<p>On the free plan a style applies to every website, which is handy if you want the same comfortable font everywhere. Subscribers can use <strong>Apply to</strong> to keep a font on one site, and turn on <strong>Re-apply my styles when pages load</strong> so it is used every time the page loads.</p>
 
 <h2>Get started</h2>
 ${cta}
@@ -315,6 +368,7 @@ ${cta}
         description:
             'Long lines, tiny text and glaring white pages make articles tiring to read. Here is how to fix width, spacing and colours on any website in your browser.',
         published: '2026-12-08',
+        updated: '2026-12-22',
         image: 'show-case-6.webp',
         imageAlt: 'A Medium article restyled with a dark reading theme',
         body: `
@@ -324,7 +378,7 @@ ${cta}
 <h2>Start with a reading preset</h2>
 <p>These free presets are designed for reading:</p>
 <ul>
-  <li><strong>Tight Reader</strong>: narrows the page to half the screen width, uses the Inter font and puts light text on a near-black background. Shorter lines are easier for your eyes to follow.</li>
+  <li><strong>Tight Reader</strong>: narrows the column of text to about half the screen, uses the Inter font and puts light text on a near-black background. Menus and sidebars keep their size. Shorter lines are easier for your eyes to follow.</li>
   <li><strong>Sepia</strong>: a warm, paper-like background with brown text, softer than white.</li>
   <li><strong>Minimalist</strong>: an off-white background with the Merriweather serif font.</li>
   <li><strong>Milky</strong>: a soft light grey background, for when white is too bright but dark feels wrong.</li>
@@ -334,16 +388,16 @@ ${cta}
 <h2>Fine-tune it with a custom style</h2>
 <p>Subscribers can build a reading style that fits them exactly. In the <strong>Custom Style</strong> tab:</p>
 <ul>
-  <li><strong>Width</strong> sets how much of the screen the page uses, as a percentage. Somewhere between 50% and 70% keeps lines comfortable on a large monitor.</li>
+  <li><strong>Width</strong> sets how wide the column of text is, as a percentage of the screen. Somewhere between 40% and 60% keeps lines comfortable on a large monitor.</li>
   <li><strong>Font Size</strong> makes small text bigger without zooming the whole page.</li>
   <li><strong>Line Height</strong> adds space between lines, which helps you keep your place.</li>
   <li><strong>Letter Spacing</strong> and <strong>Word Spacing</strong> separate characters and words, which many readers with dyslexia find helpful.</li>
-  <li><strong>Background Color</strong> and <strong>Font Color</strong> set the contrast you are comfortable with.</li>
+  <li><strong>Background Color</strong> and <strong>Color</strong> (for text) set the contrast you are comfortable with.</li>
 </ul>
 <p>Headers and paragraphs have their own settings, so you can keep headings compact while giving body text more room. Save the result with <strong>Create Style</strong>.</p>
 
 <h2>Read comfortably everywhere</h2>
-<p>Once you have a style you like, subscribers can turn on <strong>auto-apply</strong> so it's used on every page as it loads, choose <strong>Apply this style only to this website</strong> for sites that need special treatment, and <strong>sync</strong> styles across browsers.</p>
+<p>Once you have a style you like, subscribers can turn on <strong>Re-apply my styles when pages load</strong>, use <strong>Apply to</strong> for sites that need special treatment, and <strong>sync</strong> styles across browsers.</p>
 
 <h2>Get started</h2>
 ${cta}
