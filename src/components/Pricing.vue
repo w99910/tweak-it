@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { tick, arrowRight } from '../icons';
-import { open } from '../api';
+import InstallButton from './InstallButton.vue';
 import { onMounted, ref } from 'vue';
 
 // @ts-ignore
@@ -56,12 +56,11 @@ onMounted(() => {
                     <h2 class="text-primary text-2xl sm:text-3xl">Free Tier - Forever</h2>
                 </div>
                 <div class="mt-2 sm:mt-6">
-                    <button @click="open"
-                        class="px-4 xl:px-8 flex items-center !shadow gap-x-2 py-4 rounded-lg !bg-transparent border-primary border text-slate-100">
+                    <InstallButton class="px-4 xl:px-8 py-4 !shadow !bg-transparent border-primary border !text-slate-100">
                         Get Started
-                        <p class="w-6 h-6" v-html="arrowRight">
-                        </p>
-                    </button>
+                        <span class="w-6 h-6" v-html="arrowRight">
+                        </span>
+                    </InstallButton>
                 </div>
             </div>
             <div class="flex flex-col w-full sm:w-1/2 xl:p-8 sm:p-4 sm:mt-0 mt-10 gap-y-8">

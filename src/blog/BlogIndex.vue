@@ -7,7 +7,7 @@ import { formatDate, imageUrl } from './format';
 const url = 'https://tweakit.today/blog';
 const title = 'Blog – Guides for Restyling Websites | TweakIt';
 const description =
-    'Guides to changing how websites look: transparent YouTube, dark mode on any site, custom Reddit themes, fonts and easier reading.';
+    'Guides to changing how websites look: backgrounds, transparent YouTube, dark mode on any site, custom Reddit themes, fonts and easier reading.';
 
 const sorted = [...posts].sort((a, b) => b.published.localeCompare(a.published));
 

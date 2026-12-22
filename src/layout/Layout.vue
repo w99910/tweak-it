@@ -3,7 +3,8 @@ import { lightning } from '../icons';
 import AppFooter from '../components/App-Footer.vue';
 import { reactive } from 'vue';
 import { onMounted } from 'vue';
-import { open } from '../api';
+
+import InstallButton from '../components/InstallButton.vue';
 
 const data = reactive({
     width: 0,
@@ -25,8 +26,7 @@ onMounted(() => {
 
 <template>
     <div id="container"
-        class="bg-radial-green scroll-smooth font-inter text-slate-200 tracking-wider flex flex-col items-center overflow-y-auto overflow-x-hidden"
-        :style="data.width ? { width: data.width + 'px', height: data.height + 'px' } : { width: '100vw', height: '100vh' }">
+        class="bg-radial-green bg-fixed font-inter text-slate-200 tracking-wider flex flex-col items-center min-h-screen w-full overflow-x-clip">
         <!-- <div class="w-full p-3 gap-x-2 bg-primary text-dark flex items-center justify-center"> <svg
                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -42,13 +42,13 @@ onMounted(() => {
                     class="w-full sm:w-10/12 md:w-9/12 lg:w-8/12 2xl:w-7/12   py-4 flex items-center justify-between">
                     <router-link to="/" class="shrink-0">
                         <div class="flex items-center gap-x-2 shrink-0">
-                            <img src="../assets/logo.svg" class="shrink-0" />
+                            <img src="../assets/logo.svg" alt="TweakIt home" class="shrink-0" />
                         </div>
                     </router-link>
-                    <nav v-show="data.width === 0 || data.width > 640 || data.showNav"
+                    <nav v-show="data.width === 0 || data.width > 640 || data.showNav" @click="data.showNav = false"
                         :class="{ 'hidden sm:flex': data.width === 0 }"
                         :style="data.width === 0 || data.width > 640 ? {} : { width: data.width + 'px', height: data.height + 'px' }"
-                        class="flex sm:flex-row flex-col z-10 justify-center sm:bg-none bg-nav-gradient sm:justify-start fixed  top-0 left-0 sm:relative gap-y-8 items-center sm:gap-x-4 xl:gap-x-8">
+                        class="flex sm:flex-row flex-col z-10 justify-center sm:bg-none bg-nav-gradient sm:justify-start fixed  top-0 left-0 sm:relative gap-y-8 items-center sm:gap-x-4 xl:gap-x-6 sm:ml-4">
                         <svg @click="data.showNav = false" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round"
@@ -57,22 +57,21 @@ onMounted(() => {
                             <path d="m6 6 12 12" />
                         </svg>
                         <a href="/#features" class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Features</a>
+                        <router-link to="/themes" class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Themes</router-link>
                         <a href="https://doc.tweakit.today" target="_blank"
-                            class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Documentation</a>
+                            class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Docs</a>
                         <a href="/#pricing" class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Pricing</a>
                         <a href="/#frequently-asked-questions" class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">FAQs</a>
                         <router-link to="/blog" class="text-lg sm:text-base xl:text-lg no-underline whitespace-nowrap">Blog</router-link>
-                        <button @click="open"
-                            class="flex focus:outline-none sm:hidden items-center px-4 py-2 rounded-md gap-x-2 bg-primary text-text-primary">
+                        <InstallButton class="sm:hidden px-4 py-2">
                             Get Started
                             <span class="w-6 h-6 flex" v-html="lightning"></span>
-                        </button>
+                        </InstallButton>
                     </nav>
-                    <button @click="open"
-                        class="items-center hidden xl:flex shrink-0 whitespace-nowrap px-4 py-2 rounded-md gap-x-2 bg-primary text-text-primary">
+                    <InstallButton class="hidden xl:inline-flex shrink-0 whitespace-nowrap px-4 py-2">
                         Get Started
                         <span class="w-6 h-6 flex" v-html="lightning"></span>
-                    </button>
+                    </InstallButton>
                     <svg v-show="!data.showNav" @click="data.showNav = true" xmlns="http://www.w3.org/2000/svg"
                         width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                         stroke-linecap="round" stroke-linejoin="round"

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useHead } from '@unhead/vue';
 import Layout from '../layout/Layout.vue';
-import { open } from '../api';
+import InstallButton from '../components/InstallButton.vue';
 import { arrowRight } from '../icons';
 import { posts, getPost } from './posts';
 import { formatDate, imageUrl } from './format';
@@ -90,11 +90,10 @@ useHead({
             <div class="post-body" v-html="post.body"></div>
 
             <div class="flex flex-col items-center gap-y-4 py-4">
-                <button @click="open"
-                    class="flex items-center gap-x-2 px-6 py-3 rounded-lg bg-primary text-text-primary font-medium">
-                    Add TweakIt for free
+                <InstallButton class="px-6 py-3" v-slot="{ browser }">
+                    Add TweakIt to {{ browser }}, free
                     <span class="w-6 h-6 flex" v-html="arrowRight"></span>
-                </button>
+                </InstallButton>
             </div>
 
             <aside class="flex flex-col gap-y-4 border-t border-gray-700 pt-8">
@@ -103,6 +102,7 @@ useHead({
                     <li v-for="other in others" :key="other.slug">
                         <router-link :to="`/blog/${other.slug}`">{{ other.heading }}</router-link>
                     </li>
+                    <li><router-link to="/themes">All 18 free website themes</router-link></li>
                     <li><router-link to="/transparent-youtube">Make YouTube transparent</router-link></li>
                 </ul>
             </aside>
@@ -151,5 +151,17 @@ useHead({
     border-radius: 0.25rem;
     background: rgba(255, 255, 255, 0.08);
     word-break: break-word;
+}
+
+.post-body :deep(pre) {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: rgba(0, 0, 0, 0.35);
+    overflow-x: auto;
+}
+
+.post-body :deep(pre code) {
+    padding: 0;
+    background: none;
 }
 </style>

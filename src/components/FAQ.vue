@@ -3,6 +3,9 @@
 import { chevronRight } from '../icons';
 
 const faqs = [{
+    question: 'Is TweakIt free?',
+    answer: `Yes. Installing TweakIt and using all <a class="text-primary underline" href="/themes">18 preset themes</a> is free. Custom styles, per-site styles, re-applying styles when pages load and sync come with a one-time <a class="text-primary underline" href="/#pricing">lifetime plan</a>.`,
+}, {
     question: 'Do you collect my data?',
     answer: `TL;DR - We only collect your name and email in order to manage your subscription and account status. You can always turn on/off the "sync settings" feature if you don't want to store your styles in our server. For more information, please consult our <a class="text-primary underline" href="/privacy-policy" target="_blank">privacy_policy</a>.`,
 }, {
@@ -17,7 +20,7 @@ const faqs = [{
     answer: `Paid subscriptions are non-refundable. If you experience an issue, please contact us at <a class="text-primary cursor-pointer underline" href="mailto:support@tweakit.today" target="_blank">support@tweakit.today</a>, and we will work to resolve it.`,
 }, {
     question: 'Does it work on my browser?',
-    answer: `Currently, we support Chrome, Chromium, Arc Browser, Brave Browser, Firefox Browser and Zen Browser. You can download related extension <a class="text-primary cursor-pointer underline" href="https://doc.tweakit.today" target="_blank">here</a>.`
+    answer: `Currently, we support Chrome, Chromium, Microsoft Edge, Arc Browser, Brave Browser, Firefox Browser and Zen Browser. You can download related extension <a class="text-primary cursor-pointer underline" href="https://doc.tweakit.today" target="_blank">here</a>.`
 }]
 
 const toggleQuestion = function (index: number) {
