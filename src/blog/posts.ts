@@ -27,6 +27,113 @@ const cta = `<p>TweakIt is free to install on Chrome, Firefox, Edge, Brave, Arc 
 
 export const posts: BlogPost[] = [
     {
+        slug: 'best-chrome-extensions',
+        title: '12 Best Chrome Extensions for 2027',
+        heading: 'The 12 best Chrome extensions for 2027',
+        description:
+            'Our 12 Chrome extension picks for 2027: ad blocking, passwords, dark mode, YouTube, tabs, notes and custom themes, with what is free and what to watch for.',
+        published: '2026-12-30',
+        image: 'best-chrome-extensions.webp',
+        imageAlt: 'The words 12 best Chrome extensions for 2027 beside three websites restyled with TweakIt themes',
+        body: `
+<p>A good Chrome extension fixes one everyday annoyance and then stays out of your way. These are our 12 picks for 2027, one for each job, so you can take the two or three you need and skip the rest.</p>
+<p><strong>How we chose:</strong> we make TweakIt, which is first on the list. The other 11 are made by other people, and nobody paid to be included. On December 30, 2026 we checked that each one was available in the Chrome Web Store and had been updated during 2026. The order is by topic, not a ranking.</p>
+
+<h2>The short list</h2>
+<ul>
+  <li><a href="#custom-themes">TweakIt</a> gives any website a new look</li>
+  <li><a href="#ad-blocker">uBlock Origin Lite</a> blocks ads and trackers</li>
+  <li><a href="#password-manager">Proton Pass</a> saves and fills in your passwords</li>
+  <li><a href="#dark-mode">Dark Reader</a> turns every site dark automatically</li>
+  <li><a href="#youtube-sponsors">SponsorBlock</a> skips sponsor segments in YouTube videos</li>
+  <li><a href="#youtube-distractions">Unhook</a> hides YouTube recommendations and Shorts</li>
+  <li><a href="#grammar-checker">Harper</a> checks your English without sending it anywhere</li>
+  <li><a href="#tab-manager">OneTab</a> folds all your open tabs into one list</li>
+  <li><a href="#web-clipper">Obsidian Web Clipper</a> saves pages and highlights to your notes</li>
+  <li><a href="#bookmark-manager">Raindrop.io</a> organises bookmarks across your devices</li>
+  <li><a href="#keyboard-shortcuts">Vimium</a> lets you browse from the keyboard</li>
+  <li><a href="#custom-css">Stylus</a> runs your own CSS on any site</li>
+</ul>
+
+<h2 id="custom-themes">1. Restyling websites: TweakIt</h2>
+<p><strong>This one is ours</strong>, so weigh our opinion accordingly. <a href="https://chromewebstore.google.com/detail/tweakit-custom-themes-for/gkeoohnfijokalcjimhnodjlbdgfbibb" target="_blank" rel="noopener">TweakIt</a> changes how websites look. Open a site, pick one of 18 themes and press <strong>Apply Style</strong>. There are dark and sepia themes, gradients, photo backgrounds and a transparent one, and <strong>Reset</strong> puts the page back.</p>
+<p><strong>Good for:</strong> people who want YouTube, Reddit or GitHub to look like their own. See every look on the <a href="/themes">themes page</a>, or start with <a href="/blog/change-youtube-background">changing the YouTube background</a>.</p>
+<p><strong>Cost:</strong> all 18 themes are free. Your own fonts, colours and backgrounds, per-site styles, automatic re-applying and sync need the paid <a href="/#pricing">lifetime plan</a>.</p>
+
+<h2 id="ad-blocker">2. Blocking ads: uBlock Origin Lite</h2>
+<p>The original uBlock Origin no longer runs in current versions of Chrome, because Google has <a href="https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline" target="_blank" rel="noopener">switched off the older extension system</a> it was built on. <a href="https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh" target="_blank" rel="noopener">uBlock Origin Lite</a> is the replacement from the same developer. It blocks ads and trackers as soon as you install it, and Chrome does the filtering itself, so the extension uses no memory or processor time while it blocks.</p>
+<p><strong>Worth knowing:</strong> it has fewer controls than the original, and some sites that detect ad blockers are harder for it to handle. If you miss the full version, it still works in Firefox.</p>
+<p><strong>Cost:</strong> free.</p>
+
+<h2 id="password-manager">3. Passwords: Proton Pass</h2>
+<p>If you install only one extension for safety, make it a password manager. <a href="https://chromewebstore.google.com/detail/proton-pass-free-password/ghmbeldphafepmbegfdlkpapadhbakde" target="_blank" rel="noopener">Proton Pass</a> is open source and end-to-end encrypted. Its <a href="https://proton.me/pass/pricing" target="_blank" rel="noopener">free plan</a> covers unlimited logins on unlimited devices, passkeys, and 10 email aliases that hide your real address when you sign up for things.</p>
+<p><strong>What about Bitwarden?</strong> It is on most lists like this one and its free plan is still generous. In late December 2026, though, many recent Chrome Web Store reviews say the extension is failing to load. If it works for you, there is no need to switch.</p>
+<p><strong>Cost:</strong> free, with a paid plan for extras such as unlimited aliases.</p>
+
+<h2 id="dark-mode">4. Automatic dark mode: Dark Reader</h2>
+<p><a href="https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh" target="_blank" rel="noopener">Dark Reader</a> makes a dark version of each site as you browse. You can adjust brightness and contrast, switch it off for particular sites and have it follow your system's dark mode.</p>
+<p><strong>Dark Reader or TweakIt?</strong> If all you want is dark mode everywhere, on its own, choose Dark Reader. If you want a choice of looks, choose TweakIt. Don't run both on the same site, because they will fight over the colours. Our guide to <a href="/blog/dark-mode-for-any-website">dark mode on any website</a> covers the TweakIt way.</p>
+<p><strong>Watch for copies:</strong> the store has several extensions with nearly the same name. The original is published by Dark Reader Ltd.</p>
+
+<h2 id="youtube-sponsors">5. Skipping YouTube sponsor segments: SponsorBlock</h2>
+<p><a href="https://chromewebstore.google.com/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone" target="_blank" rel="noopener">SponsorBlock</a> jumps over the "this video is sponsored by" parts of YouTube videos. Viewers mark where those parts start and end, and everyone else skips them. It can also skip intros, outros and reminders to subscribe.</p>
+<p><strong>Worth knowing:</strong> it relies on other viewers, so brand new or little-watched videos may have nothing marked yet.</p>
+<p><strong>Cost:</strong> free and open source.</p>
+
+<h2 id="youtube-distractions">6. A calmer YouTube: Unhook</h2>
+<p><a href="https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid" target="_blank" rel="noopener">Unhook</a> hides the parts of YouTube that keep you there longer than you meant to stay: the home feed, recommended videos, Shorts, comments and end-screen suggestions. Each has its own switch, so you can remove Shorts and keep the rest.</p>
+<p><strong>Good for:</strong> anyone who opens YouTube for one video and looks up an hour later.</p>
+<p><strong>Cost:</strong> free, with optional donations.</p>
+
+<h2 id="grammar-checker">7. Grammar and spelling: Harper</h2>
+<p>LanguageTool used to be the easy free choice here, but its browser extension <a href="https://www.neowin.net/news/languagetool-browser-extension-is-no-longer-free-for-its-six-million-users/" target="_blank" rel="noopener">became a paid product in 2026</a>. <a href="https://chromewebstore.google.com/detail/private-grammar-spell-che/lodbfhdipoipcjmlebjbgmmgekckhpfb" target="_blank" rel="noopener">Harper</a> is a free, open-source alternative that <a href="https://writewithharper.com/" target="_blank" rel="noopener">checks your writing on your own computer</a> instead of sending it to a server.</p>
+<p><strong>Worth knowing:</strong> it only supports English for now, and it is a much smaller project than Grammarly or LanguageTool.</p>
+<p><strong>Cost:</strong> free.</p>
+
+<h2 id="tab-manager">8. Too many tabs: OneTab</h2>
+<p>Click the <a href="https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall" target="_blank" rel="noopener">OneTab</a> icon and all your open tabs collapse into a single list. Reopen them one at a time or all together. Closed tabs stop using memory, which helps on an older laptop.</p>
+<p><strong>Worth knowing:</strong> the list is kept in your browser, so save anything you can't afford to lose as a bookmark too.</p>
+
+<h2 id="web-clipper">9. Saving articles as notes: Obsidian Web Clipper</h2>
+<p><a href="https://chromewebstore.google.com/detail/obsidian-web-clipper/cnjifjpddelmedmihgijeibhnjfabmlf" target="_blank" rel="noopener">Obsidian Web Clipper</a> saves an article, a recipe or just the paragraph you selected into Obsidian, where you can read it offline. You can highlight as you read, and your highlights are there when you return to the page.</p>
+<p><strong>Good for:</strong> students, researchers and anyone who already keeps notes in Obsidian. If you don't use Obsidian, look at the next one instead.</p>
+
+<h2 id="bookmark-manager">10. Better bookmarks: Raindrop.io</h2>
+<p><a href="https://chromewebstore.google.com/detail/raindropio/ldgfbffkinooeloadekpmfoklnobpien" target="_blank" rel="noopener">Raindrop.io</a> replaces the browser's bookmark folders with collections and tags that you can reach from any browser or phone.</p>
+<p><strong>Cost:</strong> the free plan has unlimited bookmarks and devices. Searching the full text of saved pages and keeping permanent copies of them need the <a href="https://raindrop.io/pro/buy" target="_blank" rel="noopener">Pro plan</a>.</p>
+
+<h2 id="keyboard-shortcuts">11. Browsing without a mouse: Vimium</h2>
+<p>With <a href="https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb" target="_blank" rel="noopener">Vimium</a>, press <code>f</code> and every link on the page gets a letter; type the letter to open it. <code>j</code> and <code>k</code> scroll, and <code>?</code> shows all the shortcuts. The keys come from the Vim text editor, but you don't need to know Vim to use them.</p>
+<p><strong>Good for:</strong> developers and anyone who would rather keep their hands on the keyboard.</p>
+
+<h2 id="custom-css">12. Writing your own CSS: Stylus</h2>
+<p><a href="https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne" target="_blank" rel="noopener">Stylus</a> is for people who want full control over how a site looks and are happy to write CSS to get it. You can also install styles that other people have shared.</p>
+<p><strong>Stylus or TweakIt?</strong> Stylus can change anything, but you write the rules, or find them, and fix them when a site is redesigned. TweakIt does less and needs no code.</p>
+
+<h2>Which ones should you install first?</h2>
+<ul>
+  <li><strong>For most people:</strong> uBlock Origin Lite and Proton Pass.</li>
+  <li><strong>If you watch a lot of YouTube:</strong> SponsorBlock and Unhook, plus TweakIt for a <a href="/transparent-youtube">transparent YouTube</a>.</li>
+  <li><strong>If you read a lot online:</strong> Obsidian Web Clipper or Raindrop.io, and a <a href="/blog/make-websites-easier-to-read">reading theme</a> to make long pages easier on your eyes.</li>
+  <li><strong>If you live in your browser for work:</strong> OneTab, Harper and Vimium.</li>
+</ul>
+
+<h2>How to install extensions safely</h2>
+<ul>
+  <li><strong>Check who made it.</strong> Popular extensions attract copies with similar names and icons. Follow a link from the maker's own website when you can.</li>
+  <li><strong>Read the permissions.</strong> An ad blocker needs to work on every page. A calculator doesn't.</li>
+  <li><strong>Limit where it runs.</strong> Go to <strong>Extensions</strong>, then <strong>Manage extensions</strong>, then <strong>Details</strong>. For many extensions you can set site access to <strong>On select</strong> or <strong>On specific sites</strong>.</li>
+  <li><strong>Remove what you don't use.</strong> Extensions can be sold to new owners or change what they do in an update, so fewer is safer.</li>
+</ul>
+
+<h2>Do these work in Edge, Brave and other browsers?</h2>
+<p>Edge, Brave, Opera, Vivaldi and Arc are built on the same base as Chrome and can generally install extensions from the Chrome Web Store. Firefox uses its own store, and TweakIt is there as well.</p>
+
+<h2>Try TweakIt</h2>
+${cta}
+`,
+    },
+    {
         slug: 'change-website-background',
         title: 'How to Change the Background of Any Website (Colour, Picture or Gradient)',
         heading: 'How to change the background of any website',
