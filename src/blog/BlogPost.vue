@@ -118,6 +118,8 @@ useHead({
 }
 
 .post-body :deep(h2) {
+    /* Keep in-page links clear of the fixed site header. */
+    scroll-margin-top: 6rem;
     margin-top: 1.5rem;
     font-size: 1.5rem;
     line-height: 2rem;
